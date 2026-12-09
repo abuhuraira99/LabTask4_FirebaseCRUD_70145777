@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardApplication"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:checkable="false"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardBackgroundColor="@color/surface"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="0dp"
+    app:rippleColor="@color/navy_100"
+    app:strokeColor="@color/outline"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="16dp">
+
+        <!-- Monogram: first letter of the company, tinted by status -->
+        <TextView
+            android:id="@+id/tvMonogram"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="@drawable/bg_monogram"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.Tracker.M3.TitleLarge"
+            android:textSize="18sp"
+            tools:text="S" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvCompany"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textAppearance="@style/TextAppearance.Tracker.CardTitle"
+                    tools:text="Systems Limited" />
+
+                <TextView
+                    android:id="@+id/tvStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:background="@drawable/bg_status_pill"
+                    android:paddingHorizontal="10dp"
+                    android:paddingVertical="4dp"
+                    android:textAppearance="@style/TextAppearance.Tracker.StatusLabel"
+                    tools:text="Interview" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvRole"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:drawablePadding="8dp"
+                android:ellipsize="end"
+                android:gravity="center_vertical"
+                android:maxLines="1"
+                android:textAppearance="@style/TextAppearance.Tracker.Body"
+                android:textColor="@color/text_primary"
+                app:drawableStartCompat="@drawable/ic_work_small"
+                app:drawableTint="@color/text_tertiary"
+                tools:text="Associate Software Engineer Intern" />
+
+            <TextView
+                android:id="@+id/tvAppliedOn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:drawablePadding="8dp"
+                android:gravity="center_vertical"
+                android:textAppearance="@style/TextAppearance.Tracker.Body"
+                android:textSize="13sp"
+                app:drawableStartCompat="@drawable/ic_event_small"
+                app:drawableTint="@color/text_tertiary"
+                tools:text="Applied 18 Nov 2026" />
+
+            <TextView
+                android:id="@+id/tvNotes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_monogram"
+                android:backgroundTint="@color/canvas"
+                android:drawablePadding="8dp"
+                android:ellipsize="end"
+                android:gravity="center_vertical"
+                android:maxLines="2"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="8dp"
+                android:textAppearance="@style/TextAppearance.Tracker.Caption"
+                android:textColor="@color/text_secondary"
+                app:drawableStartCompat="@drawable/ic_notes_small"
+                app:drawableTint="@color/text_tertiary"
+                tools:text="Online test on 2 Dec" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
