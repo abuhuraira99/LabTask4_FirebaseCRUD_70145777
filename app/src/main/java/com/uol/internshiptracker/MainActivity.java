@@ -44,6 +44,9 @@ public class MainActivity extends AppCompatActivity
 
     static final String EXTRA_APP_ID = "APP_ID";
 
+    /** How long UNDO stays on screen. LENGTH_LONG (2.75 s) is too short to react to. */
+    private static final int UNDO_WINDOW_MS = 6000;
+
     private FirebaseAuth auth;
     private DatabaseReference applicationsRef;
     private DatabaseReference connectedRef;
@@ -239,7 +242,7 @@ public class MainActivity extends AppCompatActivity
         final String id = application.getId();
         applicationsRef.child(id).removeValue()
                 .addOnSuccessListener(unused -> Snackbar
-                        .make(root, R.string.application_deleted, Snackbar.LENGTH_LONG)
+                        .make(root, R.string.application_deleted, UNDO_WINDOW_MS)
                         .setAnchorView(fabAdd)
                         .setAction(R.string.action_undo, v ->
                                 // UNDO writes the same object back under the same id.
