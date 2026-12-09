@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand: UOL navy -->
+    <color name="navy_950">#0E1A33</color>
+    <color name="navy_900">#14244A</color>
+    <color name="navy_800">#1D3461</color>
+    <color name="navy_700">#2A4A85</color>
+    <color name="navy_100">#E3E9F6</color>
+    <color name="navy_50">#F1F4FB</color>
+
+    <!-- Neutrals -->
+    <color name="canvas">#F4F6FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_dim">#EEF1F6</color>
+    <color name="outline">#E3E7EE</color>
+    <color name="outline_strong">#C9D0DC</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475467</color>
+    <color name="text_tertiary">#8A94A6</color>
+    <color name="text_on_navy">#FFFFFF</color>
+    <color name="text_on_navy_muted">#B9C5DE</color>
+    <color name="error">#C4321F</color>
+    <color name="live">#16A34A</color>
+    <color name="offline">#D97706</color>
+    <color name="scrim_soft">#14000000</color>
+
+    <!-- Status labels: text colour on a soft tonal background -->
+    <color name="status_applied_fg">#1D4ED8</color>
+    <color name="status_applied_bg">#E7EEFF</color>
+    <color name="status_interview_fg">#B45309</color>
+    <color name="status_interview_bg">#FFF2DC</color>
+    <color name="status_offer_fg">#047857</color>
+    <color name="status_offer_bg">#DFF6EC</color>
+    <color name="status_rejected_fg">#B42318</color>
+    <color name="status_rejected_bg">#FDE8E7</color>
+
+    <color name="ic_launcher_background">#1D3461</color>
+</resources>

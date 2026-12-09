@@ -1,0 +1,284 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.InternshipTracker" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/navy_800</item>
+        <item name="colorOnPrimary">@color/text_on_navy</item>
+        <item name="colorPrimaryContainer">@color/navy_100</item>
+        <item name="colorOnPrimaryContainer">@color/navy_900</item>
+        <item name="colorSecondary">@color/navy_700</item>
+        <item name="colorSecondaryContainer">@color/navy_100</item>
+        <item name="colorOnSecondaryContainer">@color/navy_900</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceContainerHigh">@color/surface</item>
+        <item name="colorSurfaceContainerHighest">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/outline_strong</item>
+        <item name="colorOutlineVariant">@color/outline</item>
+        <item name="colorError">@color/error</item>
+        <item name="android:colorBackground">@color/canvas</item>
+        <item name="android:windowBackground">@color/canvas</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.Tracker.M3.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Tracker.M3.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.Tracker.M3.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.Tracker.M3.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Tracker.M3.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Tracker.M3.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Tracker.M3.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Tracker.M3.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Tracker.M3.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.Tracker.M3.LabelSmall</item>
+        <item name="android:statusBarColor" tools:ignore="NewApi">@android:color/transparent</item>
+        <item name="android:navigationBarColor" tools:ignore="NewApi">@android:color/transparent</item>
+        <item name="textInputStyle">@style/Widget.Tracker.TextInputLayout</item>
+        <item name="checkboxStyle">@style/Widget.Tracker.CheckBox</item>
+        <item name="snackbarStyle">@style/Widget.Tracker.Snackbar</item>
+        <item name="snackbarButtonStyle">@style/Widget.Tracker.SnackbarButton</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Tracker.Dialog</item>
+        <item name="materialCalendarTheme">@style/ThemeOverlay.Material3.MaterialCalendar</item>
+        <item name="android:datePickerDialogTheme">@style/ThemeOverlay.Tracker.DatePicker</item>
+    </style>
+
+    <style name="Theme.InternshipTracker" parent="Base.Theme.InternshipTracker" />
+
+    <!-- Top app bar on the navy header -->
+    <style name="Widget.Tracker.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@android:color/transparent</item>
+        <item name="titleTextAppearance">@style/TextAppearance.Tracker.ToolbarTitle</item>
+        <item name="subtitleTextAppearance">@style/TextAppearance.Tracker.ToolbarSubtitle</item>
+        <item name="titleTextColor">@color/text_on_navy</item>
+        <item name="subtitleTextColor">@color/text_on_navy_muted</item>
+        <item name="navigationIconTint">@color/text_on_navy</item>
+    </style>
+
+    <style name="Widget.Tracker.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">14dp</item>
+        <item name="boxCornerRadiusTopEnd">14dp</item>
+        <item name="boxCornerRadiusBottomStart">14dp</item>
+        <item name="boxCornerRadiusBottomEnd">14dp</item>
+        <item name="boxStrokeColor">@color/navy_800</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxBackgroundColor">@color/surface</item>
+        <item name="startIconTint">@color/text_tertiary</item>
+        <item name="endIconTint">@color/text_tertiary</item>
+        <item name="hintTextColor">@color/navy_800</item>
+        <item name="helperTextTextColor">@color/text_tertiary</item>
+    </style>
+
+    <style name="Widget.Tracker.CheckBox" parent="Widget.Material3.CompoundButton.CheckBox">
+        <item name="buttonTint">@color/navy_800</item>
+        <item name="android:textAppearance">@style/TextAppearance.Tracker.Body</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="Widget.Tracker.Snackbar" parent="Widget.Material3.Snackbar">
+        <item name="backgroundTint">@color/navy_950</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Tracker.Medium</item>
+    </style>
+
+    <style name="Widget.Tracker.SnackbarButton" parent="Widget.Material3.Button.TextButton.Snackbar">
+        <item name="android:textColor">#9DB8FF</item>
+        <item name="android:textAppearance">@style/TextAppearance.Tracker.M3.LabelLarge</item>
+    </style>
+
+    <style name="Widget.Tracker.Button.Primary" parent="Widget.Material3.Button">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="backgroundTint">@color/btn_primary_bg</item>
+        <item name="android:textColor">@color/btn_primary_text</item>
+        <item name="android:textAppearance">@style/TextAppearance.Tracker.Button</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="iconTint">@color/text_on_navy</item>
+    </style>
+
+    <style name="Widget.Tracker.Fab" parent="Widget.Material3.ExtendedFloatingActionButton.Icon.Primary">
+        <item name="backgroundTint">@color/navy_800</item>
+        <item name="android:textColor">@color/text_on_navy</item>
+        <item name="iconTint">@color/text_on_navy</item>
+        <item name="android:textAppearance">@style/TextAppearance.Tracker.M3.LabelLarge</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.Tracker.Pill</item>
+    </style>
+
+    <style name="ShapeAppearance.Tracker.Medium" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">14dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Tracker.Pill" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Confirmation dialog -->
+    <style name="ThemeOverlay.Tracker.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/navy_800</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceContainerHigh">@color/surface</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.Tracker.Dialog</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/Tracker.DialogTitle</item>
+        <item name="materialAlertDialogBodyTextStyle">@style/Tracker.DialogBody</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Tracker.DialogButton.Destructive</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Tracker.DialogButton</item>
+    </style>
+
+    <style name="ShapeAppearance.Tracker.Dialog" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+
+    <style name="Tracker.DialogTitle" parent="MaterialAlertDialog.Material3.Title.Text">
+        <item name="android:textAppearance">@style/TextAppearance.Tracker.M3.HeadlineSmall</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="Tracker.DialogBody" parent="MaterialAlertDialog.Material3.Body.Text">
+        <item name="android:textAppearance">@style/TextAppearance.Tracker.M3.BodyMedium</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+    </style>
+
+    <style name="Tracker.DialogButton" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/navy_800</item>
+        <item name="android:textAppearance">@style/TextAppearance.Tracker.M3.LabelLarge</item>
+    </style>
+
+    <style name="Tracker.DialogButton.Destructive">
+        <item name="android:textColor">@color/error</item>
+    </style>
+
+    <style name="ThemeOverlay.Tracker.DatePicker" parent="ThemeOverlay.Material3.Dialog">
+        <item name="colorAccent">@color/navy_800</item>
+        <item name="colorPrimary">@color/navy_800</item>
+        <item name="android:windowBackground">@drawable/bg_dialog</item>
+    </style>
+
+    <!-- Material 3 type scale in Inter -->
+    <style name="TextAppearance.Tracker.M3.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/inter_bold</item>
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+    <style name="TextAppearance.Tracker.M3.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+    </style>
+    <style name="TextAppearance.Tracker.M3.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.Tracker.M3.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.Tracker.M3.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.Tracker.M3.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.Tracker.M3.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.Tracker.M3.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.Tracker.M3.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+    <style name="TextAppearance.Tracker.M3.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <!-- App-specific text styles -->
+    <style name="TextAppearance.Tracker.ToolbarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="TextAppearance.Tracker.ToolbarSubtitle" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="TextAppearance.Tracker.Display" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.Tracker.CardTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">-0.005</item>
+    </style>
+
+    <style name="TextAppearance.Tracker.Body" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="TextAppearance.Tracker.Caption" parent="TextAppearance.Material3.BodySmall">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_tertiary</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+
+    <style name="TextAppearance.Tracker.Overline" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="TextAppearance.Tracker.StatusLabel" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">10.5sp</item>
+        <item name="android:letterSpacing">0.07</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="TextAppearance.Tracker.StatNumber" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">@color/text_on_navy</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <style name="TextAppearance.Tracker.Button" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/inter_semibold</item>
+        <item name="fontFamily">@font/inter_semibold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">0</item>
+    </style>
+</resources>
